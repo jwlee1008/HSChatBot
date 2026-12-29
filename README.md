@@ -1,19 +1,20 @@
 # CampusRAG 한성대학교 공식 정보 질의응답 챗봇
 
-**저학년의 반란 · 문서 기준일 2026년 11월 4일**
+**저학년의 반란 · 문서 기준일 2026년 12월 7일**
 
 CampusRAG는 한성대학교의 공개 공지, 학사 안내, FAQ와 서식을 검색해 질문에 필요한 답변과 공식 원문 출처를 제공하는 웹 챗봇입니다. 학교의 공식 서비스가 아닌 학생 프로젝트이며, 신청 기간과 자격 등 중요한 조건은 연결된 공식 원문에서 확인합니다.
 
 - 기준 저장소: [jwlee1008/HSChatBot](https://github.com/jwlee1008/HSChatBot), 브랜치 `main`
 - [문서 목록](docs/README.md) · [저장소 구성과 형상관리](docs/repository_structure.md)
+- [최신 최종 현행화 산출물 5종 (TRD·StoryBoard·OSS보고서·기능흐름도·마일스톤)](outputs/campusrag_docs_20261206/README.md): 2026-12-06 현행화 및 코드 정합성 검수 반영
 - [최신 프로그램 목록·WBS·Project Charter](outputs/campusrag_docs_20261104/README.md): 현재 코드·운영 기록 반영, 2026-11-04 개정
 - [중간발표 최종 PPT와 Word 대본](outputs/campusrag_midterm_final_20261021/README.md): 8장, 설명 7분·시연 3분
 - [홈서버 최신 코드·명칭 적용 및 발표 인계 프롬프트](docs/campusrag_home_server_presentation_handoff_20261021.md)
 - [10월 설계 산출물 4종](outputs/campusrag_design_20261018/README.md) · [제품 요구사항과 수행 계획](docs/chatbot_release_20261007/README.md)
 
-## 홈서버 상태 2026년 11월 4일
+## 홈서버 상태 (2026년 12월 6일 기준)
 
-- 배포 주소: [hschatbot.jwlee.dev](https://hschatbot.jwlee.dev). Windows 11 + Docker Desktop + Cloudflare Tunnel. 확인 시점 서버는 **수동 정지 상태**이며 로컬 `/health` 연결도 거부됨.
+- 배포 주소: [hschatbot.jwlee.dev](https://hschatbot.jwlee.dev). Windows 11 + Docker Desktop + Cloudflare Tunnel. 2026-11-04 기준 수동 정지 상태였으나, 2026-12-06 팀에서 서버 기동 및 동작을 재확인함.
 - 서버 설정: `local` / `Qwen/Qwen2.5-1.5B-Instruct`, NVIDIA GPU 예약, `jhgan/ko-sroberta-multitask` 임베딩. 활성 데이터는 `data/knowledge_runtime/active/` bind mount 사용.
 - 저장 활성본: **1,576문서 / 7,534청크**, 제목만 확보한 문서 3개. manifest 생성 2026-10-31 12:37 KST, 최신 공지 등록일 10월 30일.
 - 최근 갱신 성공: 10월 31일 12:53 KST, strict 동기화 일치·대표 검색 4/4 기록. 최근 11월 3일 작업은 `skipped_stopped`. Windows `CampusMate-KnowledgeRefresh`는 매일 06:00 KST 등록, 수동 정지 시 건너뜀.
@@ -252,6 +253,6 @@ HSChatBot/
 
 ## 팀과 라이선스
 
-팀명은 **저학년의 반란**입니다. 실명별 역할과 제출 기한은 팀에서 확정하며 문서에 임의로 추가하지 않습니다.
+팀명은 **저학년의 반란**이며 팀원은 박성주(팀장), 서윤호, 유우상, 이정환입니다.
 
 소스 코드는 [MIT License](LICENSE)에 따라 배포합니다. 모델·폰트·라이브러리와 학내 자료의 고지는 [OPEN_SOURCE_LICENSES.md](OPEN_SOURCE_LICENSES.md)를 참고합니다.
