@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T01:45:48.303830+00:00",
+  "checked_at": "2027-01-01T01:56:23.169266+00:00",
   "scope": [
     "교육정보",
     "대학생활",
@@ -19,7 +19,7 @@
       ],
       "kind": "guidance",
       "interval_days": 1,
-      "collection_status": "unchanged",
+      "collection_status": "changed",
       "boards": []
     },
     {
@@ -32,7 +32,7 @@
       ],
       "kind": "guidance",
       "interval_days": 1,
-      "collection_status": "unchanged",
+      "collection_status": "changed",
       "boards": []
     },
     {
@@ -498,7 +498,7 @@
       ],
       "kind": "guidance",
       "interval_days": 1,
-      "collection_status": "unchanged",
+      "collection_status": "changed",
       "boards": []
     },
     {
